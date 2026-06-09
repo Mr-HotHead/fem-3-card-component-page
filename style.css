@@ -1,0 +1,127 @@
+:root {
+    --card-one-bg: hsl(31, 77%, 52%);
+    --card-two-bg: hsl(184, 100%, 22%);
+    --card-three-bg: hsl(179, 100%, 13%);
+    --paragraph-color: hsla(0, 0%, 100%, 0.6);
+    --text-button-color: hsl(0, 0%, 95%);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    font-size: .9rem;
+    background-color: var(--text-button-color);
+    font-family: "Lexend Deca", sans-serif;
+}
+
+.container {
+    width: 85%;
+    max-width: 900px;
+    min-width: 300px;
+    margin: auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* 
+====================
+    TYPOGRAPHY  
+====================
+*/
+
+.card-one-color {
+    background-color: var(--card-one-bg);
+}
+
+.card-two-color {
+    background-color: var(--card-two-bg);
+}
+
+.card-three-color {
+    background-color: var(--card-three-bg);
+}
+
+.orange-text {
+    color: var(--card-one-bg);
+}
+
+.cyan-text {
+    color: var(--card-two-bg);
+}
+
+.green-text {
+    color: var(--card-three-bg);
+}
+
+.card-title {
+    font-family: "Big Shoulders", sans-serif;
+    color: var(--text-button-color);
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.card-body {
+    color: var(--paragraph-color);
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+.card-read-more {
+    padding: 1em 2em;
+    background-color: var(--text-button-color);
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 400;
+}
+
+.card-read-more:hover {
+    background: transparent;
+    color: var(--text-button-color);
+    border: 1px solid var(--text-button-color);
+}
+
+
+/* 
+====================
+    LAYOUT  
+====================
+*/
+
+.card {
+    padding: 3em;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.card-image {
+    margin: 0;
+}
+
+.card-title {
+    margin: .9em 0;
+}
+
+.card-body {
+    margin: 0;
+}
+
+.card-read-more {
+    display: block;
+    margin-top: 2em;
+}
+
+@media (min-width: 700px) {
+    .container {
+        display: flex;
+    }
+
+    .card-read-more {
+        margin-top: 5em;
+    }
+}
